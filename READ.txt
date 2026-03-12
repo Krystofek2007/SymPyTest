@@ -1,0 +1,21 @@
+# SymPy školní práce
+
+Tento projekt obsahuje řešení úloh ze symbolické matematiky pomocí knihovny **SymPy** v Pythonu.
+
+Program ukazuje například:
+- práci se symboly
+- dosazování hodnot
+- zjednodušování výrazů
+- rozklad polynomů
+- řešení rovnic
+- soustavy rovnic
+
+## Instalace
+
+Nejdříve je potřeba nainstalovat knihovnu SymPy:
+
+pip install sympy
+
+## Spuštění programu
+
+python main.py
